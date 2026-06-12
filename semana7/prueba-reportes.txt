@@ -1,0 +1,9 @@
+[
+      {
+            "id": 1,
+                "tipo": "RecolectordeBasura",
+                    "descripcion": el carrolleva semanas sin pasar"
+      }
+]
+      }
+]
